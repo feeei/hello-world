@@ -65,4 +65,3 @@
 - How I feel about reading source books for DMing: discombobulated. <!-- id:tg341 t:2026-12-08T03:00:02.000Z -->
 - Hello Dolly <!-- id:mxgzz7j4cvml t:2026-12-10T03:28:35.298Z -->
   - Make a folly <!-- id:mxh007zdsyve t:2026-12-10T03:29:22.537Z -->
-- Drink wine <!-- id:mxh00hz5sk6m t:2026-12-10T03:29:35.489Z e:2026-12-10T03:30:20.682Z -->
