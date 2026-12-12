@@ -64,4 +64,3 @@
 - With Jasmine, stuff that’s too big doesn’t register. She notices all the small fine grained intricate things: remotes, cracks, shoes <!-- id:tg340 t:2026-12-07T22:42:06.000Z -->
 - How I feel about reading source books for DMing: discombobulated. <!-- id:tg341 t:2026-12-08T03:00:02.000Z -->
 - Hello Dolly <!-- id:mxgzz7j4cvml t:2026-12-10T03:28:35.298Z -->
-  - Make a folly <!-- id:mxh007zdsyve t:2026-12-10T03:29:22.537Z -->
