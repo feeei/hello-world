@@ -30,6 +30,7 @@
   Egg light
 - note apps as art. How hitting reply to a previous message is a natural reflex <!-- id:tg279 t:2026-11-07T12:10:56.000Z -->
 - App thoughts: I really like this chat space. A singular timeline for things, and easy ways to thread convos. Threading is unceremonious, no new file needed or naming. Just replying to a previous message makes it a sub-post. Replying to a root message makes it a sibling post to other notes <!-- id:tg281 t:2026-11-07T16:18:37.000Z -->
+  - Writing this from within my new app which I vibe-coded a MVP in 30 minutes. Wild. <!-- id:mxjylicb6gfn t:2026-12-12T05:13:15.035Z -->
 - Using my body to understand how the body works. All I have is n=1, and I’ve had more success self-guided assisted diagnoses than doctor-centric ones. Success is defined by my satisfaction and path to solutions and deeper understanding. <!-- id:tg282 t:2026-11-07T16:35:59.000Z -->
 - Love how well J sleeps in this stroller. <!-- id:tg283 t:2026-11-07T16:37:27.000Z -->
 - The voice of society is strong. In order for us mere mortals to resist its influence, we need a place to feel safe and secure, away from the loudness. jf Wendell Berry essay <!-- id:tg284 t:2026-11-08T15:52:45.000Z -->
