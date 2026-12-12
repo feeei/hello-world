@@ -2,7 +2,7 @@
 
 - I use the sound of water filling up the vessel to determine how close to full I am. I also count the seconds which is about 100ml/1dl each, to get a rough idea of how much water has gone into a pot. <!-- id:tg258 t:2026-10-27T00:13:51.000Z -->
 - Jasmine fills every day with so much, that weeks feels like months. <!-- id:tg259 t:2026-10-27T04:03:24.000Z -->
-- Heaven on earth is feeling the weight of my warm sleepy baby in my arms. <!-- id:tg260 t:2026-10-28T01:37:47.000Z -->
+  - Heaven on earth is feeling the weight of my warm sleepy baby in my arms. <!-- id:tg260 t:2026-10-28T01:37:47.000Z -->
 - Rejma and ori? <!-- id:tg261 t:2026-10-29T16:53:53.000Z -->
 - A rite of passage is to go through an experience that you cannot prepare for, and that leaves you forever changed on the other side. <!-- id:tg262 t:2026-10-30T04:23:39.000Z -->
 - Parenting is tai chi - constantly redirecting energy to avoid conflict and pain until they can do it themselves <!-- id:tg263 t:2026-10-30T13:30:09.000Z -->
