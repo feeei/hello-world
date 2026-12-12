@@ -3,9 +3,9 @@
 - I use the sound of water filling up the vessel to determine how close to full I am. I also count the seconds which is about 100ml/1dl each, to get a rough idea of how much water has gone into a pot. <!-- id:tg258 t:2026-10-27T00:13:51.000Z -->
 - Jasmine fills every day with so much, that weeks feels like months. <!-- id:tg259 t:2026-10-27T04:03:24.000Z -->
   - Heaven on earth is feeling the weight of my warm sleepy baby in my arms. <!-- id:tg260 t:2026-10-28T01:37:47.000Z -->
+  - Parenting is tai chi - constantly redirecting energy to avoid conflict and pain until they can do it themselves <!-- id:tg263 t:2026-10-30T13:30:09.000Z -->
 - Rejma and ori? <!-- id:tg261 t:2026-10-29T16:53:53.000Z -->
 - A rite of passage is to go through an experience that you cannot prepare for, and that leaves you forever changed on the other side. <!-- id:tg262 t:2026-10-30T04:23:39.000Z -->
-- Parenting is tai chi - constantly redirecting energy to avoid conflict and pain until they can do it themselves <!-- id:tg263 t:2026-10-30T13:30:09.000Z -->
 - It’s 2026 and Bon Jovi is on tour. It was my first boyfriend’s favourite band. Hearing their songs, my body squirms uncomfortably from the association that’s still there over 20 years later. <!-- id:tg264 t:2026-10-30T17:51:37.000Z -->
 - Honour where knowledge came from, but no need to call it by the person who discovered it. It completely discredits the genius of the phenomenon, which was there all along but we were blind to it until now. The majority of things that are named after the people who discovered it are from people who had time on their hands because socio-cultural environment afforded this to them. More should be like Montessori: discover something big, and not want it named after them because it should be the basis of a new science. <!-- id:tg265 t:2026-10-31T16:34:26.000Z -->
 - I’ve learned to completely decouple my face from my brain activity. This means I may look completely neutral faced but my mind is spinning dizzy from panic. It’s my default masking reaction to any surprising or shocking situation that I have no preprogrammed response to. <!-- id:tg266 t:2026-11-01T16:51:32.000Z -->
