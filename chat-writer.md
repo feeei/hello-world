@@ -63,3 +63,8 @@
   My great satisfaction from all this is merely that I’ve confirmed my theory on bad faith actors for myself. Societal villains don’t all look the same and can sometimes look similar to me.
 - With Jasmine, stuff that’s too big doesn’t register. She notices all the small fine grained intricate things: remotes, cracks, shoes <!-- id:tg340 t:2026-12-07T22:42:06.000Z -->
 - How I feel about reading source books for DMing: discombobulated. <!-- id:tg341 t:2026-12-08T03:00:02.000Z -->
+- Wishlist for the chat writer: <!-- id:mxjzujd76hmw t:2026-12-12T05:48:15.884Z -->
+  Quote newer messages? Or leave as is and instead allow naming of a thread?
+  View chat data as threads (forum)
+  Promote thread to own chat
+  Chat menu to pick a chat
